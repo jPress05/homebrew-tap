@@ -1,6 +1,6 @@
 cask "codistill" do
   version "1.0.0"
-  sha256 "031cb839ba313795a170b6c9a74f835c9f5206debbbdbdd3358dc7ec529f20f3"
+  sha256 "fc4a35a55064511a856670af768ea5aab56a0980a28fcbb04c7b99b3b7488de9"
 
   url "https://github.com/jPress05/codistill/releases/download/v#{version}/Codistill-#{version}.zip"
   name "Codistill"
