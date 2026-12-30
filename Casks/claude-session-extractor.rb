@@ -7,7 +7,7 @@ cask "claude-session-extractor" do
   desc "Native macOS GUI for browsing, searching, and exporting Claude Code sessions"
   homepage "https://github.com/jPress05/claude-session-extractor"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Claude Session Extractor.app"
 
