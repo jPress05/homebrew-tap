@@ -1,11 +1,11 @@
-cask "claude-session-extractor" do
+cask "claude-session-extractor-app" do
   version "1.0.0"
   sha256 "d10e1af0e4cffdf218b90029a0eaef9335a1b55f2ef14ebc378b33952865ff9b"
 
-  url "https://github.com/jPress05/claude-session-extractor/releases/download/v#{version}/Claude-Session-Extractor-#{version}.zip"
+  url "https://github.com/jPress05/claude-session-extractor-app/releases/download/v#{version}/Claude-Session-Extractor-#{version}.zip"
   name "Claude Session Extractor"
   desc "Native macOS GUI for browsing, searching, and exporting Claude Code sessions"
-  homepage "https://github.com/jPress05/claude-session-extractor"
+  homepage "https://github.com/jPress05/claude-session-extractor-app"
 
   depends_on macos: :sonoma
 
