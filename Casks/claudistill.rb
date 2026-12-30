@@ -1,6 +1,6 @@
 cask "claudistill" do
   version "1.0.1"
-  sha256 "86c6b21360a56c2d488e11c7a7e72813ea21dd9bc8c16ec3bef29a108f2659eb"
+  sha256 "864bc5c66c5c0f8b7d160e06d1134be5c1c3a98089d8cc430b7d0d1fad269aca"
 
   url "https://github.com/jPress05/claudistill/releases/download/v#{version}/Claudistill-#{version}.zip"
   name "Claudistill"
